@@ -209,7 +209,7 @@ export default function TrpgDetailPage() {
         // scrollHeight는 최소한 뷰포트(=현재 iframe 높이)만큼 보고되므로 여기에 여백을
         // 더하면 "설정 → 커진 값 보고 → 재설정" 무한 성장 루프가 됨 — 보고값 그대로,
         // 그리고 현재 높이와 사실상 같으면(±2px) 재설정하지 않음
-        const next = Math.min(200000, Math.max(200, Math.round(h)));
+        const next = Math.min(2000000, Math.max(200, Math.round(h)));
         gotHeightRef.current = true;
         const cur = frameRef.current.getBoundingClientRect().height;
         if (Math.abs(next - cur) > 2) frameRef.current.style.height = `${next}px`;
